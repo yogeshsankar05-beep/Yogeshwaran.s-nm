@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.Yogeshwaran - GitHub Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="profile-header">
+                <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-pic" id="profileImage">
+                <div class="profile-info">
+                    <h1>S.Yogeshwaran</h1>
+                    <p class="tagline">Passionate Developer | Learning & Building</p>
+                    <div class="social-links">
+                        <a href="https://github.com/yourusername" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="https://linkedin.com/in/yourusername" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="mailto:youremail@example.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <section id="about" class="card">
+                <h2>About Me</h2>
+                <p>Hello! I'm S.Yogeshwaran, an aspiring web developer keen on exploring the depths of HTML, CSS, and JavaScript. I enjoy creating responsive and user-friendly web experiences. This profile showcases some of my foundational projects.</p>
+                <button id="themeToggleButton" class="button">Toggle Dark Mode</button>
+            </section>
+
+            <section id="projects" class="card">
+                <h2>My Projects</h2>
+                <div class="project-grid">
+                    <div class="project-item">
+                        <h3>Project 1: HTML Basics</h3>
+                        <p>This project focuses on the fundamental structure of web pages using HTML5. It covers elements like headings, paragraphs, lists, links, and image embedding.</p>
+                        <a href="#" class="button view-project-btn" data-project="html">View Project</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>Project 2: CSS Styling</h3>
+                        <p>Exploring the power of CSS to style web pages. This project demonstrates concepts like selectors, box model, flexbox, grid, transitions, and responsive design.</p>
+                        <a href="#" class="button view-project-btn" data-project="css">View Project</a>
+                    </div>
+                    <div class="project-item">
+                        <h3>Project 3: JavaScript Interactivity</h3>
+                        <p>Bringing web pages to life with JavaScript. This project includes DOM manipulation, event handling, form validation, and basic interactive components.</p>
+                        <a href="#" class="button view-project-btn" data-project="javascript">View Project</a>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="card">
+                <h2>Get in Touch</h2>
+                <p>Feel free to connect with me! I'm always open to new opportunities and collaborations.</p>
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message:</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="button">Send Message</button>
+                    <p id="formMessage" class="hidden"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 S.Yogeshwaran. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
